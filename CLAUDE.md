@@ -39,7 +39,8 @@
 - Always keep pixels outside the logo identical to the product photo (verified by the engine).
 
 ## Instagram posts (LeLePrint's own feed)
-- 1080x1080, product cut out, centred, fit in 1000 px (40 px margin), no shadow, no extra text.
+- 1080x1080, product cut out, fit in 1000 px (40 px margin), no shadow, no extra text. Garments are centred
+  on the body axis (torso below the sleeves), not the bounding box: hanging sleeves spread unevenly.
   Background = house template, never modified: `tools/instagram/sfondo-bianco.png` for dark products,
   `sfondo-nero.png` for light ones (`tools/instagram/componi_post.py` picks by product luminance).
 - Garments arrive on green screen on a valet stand (wooden neck hanger + black bar/hooks, wooden stand,
