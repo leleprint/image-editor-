@@ -38,6 +38,20 @@
 - Default placements follow `imgedit/mockup/placements.py`; always state assumptions (garment size, bag size).
 - Always keep pixels outside the logo identical to the product photo (verified by the engine).
 
+## Instagram posts (LeLePrint's own feed)
+- 1080x1080, product cut out, centred, fit in 1000 px (40 px margin), no shadow, no extra text.
+  Background = house template, never modified: `tools/instagram/sfondo-bianco.png` for dark products,
+  `sfondo-nero.png` for light ones (`tools/instagram/componi_post.py` picks by product luminance).
+- Garments arrive on green screen on a valet stand (wooden neck hanger + black bar/hooks, wooden stand,
+  white table): remove all of it, keep only the garment, edge may be trimmed a few mm
+  (`tools/instagram/scontorna_capo.py`; wood is found by its brown-orange colour, so check brown garments by hand).
+  Gadgets: always remove the whole background, including inside rings; drop pieces cut by the photo edge.
+- Caption (Italian), as in the shop's own posts: emoji hook line; "Per <Cliente> abbiamo realizzato ..."
+  (products, colours, technique); one line on the benefit; emoji bullet list; "✅ Anche pochi pezzi",
+  "✅ Configuri tutto online su leleprint.com"; question to the reader; "📩 Scrivici per un preventivo!",
+  "🌐 leleprint.com", "📱 @leleprint_"; CamelCase hashtags starting #LeLePrint, incl. client name and city.
+  Technique wording: "vinile da intaglio". Ask for the client's Instagram handle before tagging; never guess it.
+
 ## Final delivery (ALWAYS, at the end of every job)
 When a job is finished, without being asked, build ONE folder named after the client
 (e.g. "Dance Studio Bovolone") with Italian names, zip it as "<Cliente>.zip" and send it:
