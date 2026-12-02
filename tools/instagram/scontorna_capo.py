@@ -68,10 +68,42 @@ if len(cols):
     med = np.array([np.median(pad[i:i + win]) for i in range(len(t))])
     bump = t < med - W / 2000 * 15
     if 'wx0' in globals():
-        bump &= (cols < wx0 - W / 2000 * 40) | (cols >= wx0 + ww + W / 2000 * 40)  # never touch the collar
+        bump &= (cols < wx0 - 0.35 * ww) | (cols >= wx0 + 1.35 * ww)  # never touch the collar/neckline
     for x, mv in zip(cols[bump], med[bump]):
         m[:int(mv), x] = 0
     print('hook columns removed', int(bump.sum()))
+# front view: open the neck - the inside back of the shirt (and its label) seen through the collar goes,
+# as in the shop's posts. The front collar's inner edge is a bright-over-dark U below the wood: fit a
+# parabola to it robustly; back views have no such edge (few inliers) and are left alone.
+if 'y_cut' in globals():
+    Lb = cv2.GaussianBlur(a.astype(np.float32).mean(-1), (0, 0), 3)
+    gy = cv2.Sobel(Lb, cv2.CV_32F, 0, 1, ksize=5)
+    pts = []
+    for x in range(int(wx0 - 0.15 * ww), int(wx0 + 1.15 * ww), 4):
+        best = None
+        for y in range(y_cut + 5, min(H - 30, int(y_cut + 0.9 * ww))):
+            if gy[y, x] > 0 and Lb[y + 4:y + 24, x].max() < 70 and Lb[y - 6, x] < Lb[y + 8, x] - 4:
+                if best is None or gy[y, x] > best[1]:
+                    best = (y, gy[y, x])
+        if best:
+            pts.append((x, best[0]))
+    pts = np.array(pts, float)
+    coef, nin = None, 0
+    rng = np.random.default_rng(0)
+    for _ in range(400 if len(pts) >= 10 else 0):
+        smp = pts[rng.choice(len(pts), 3, replace=False)]
+        c = np.polyfit(smp[:, 0], smp[:, 1], 2)
+        if c[0] >= 0:
+            continue
+        inl = np.abs(np.polyval(c, pts[:, 0]) - pts[:, 1]) < 6
+        if inl.sum() > nin:
+            nin, coef = int(inl.sum()), np.polyfit(pts[inl, 0], pts[inl, 1], 2)
+    if coef is not None and nin >= 30 and nin >= 0.6 * len(pts):
+        for x in range(wx0, wx0 + ww):
+            m[:max(0, int(np.polyval(coef, x)) - 2), x] = 0
+        print('front view: neck opened along the collar edge', nin, '/', len(pts), 'points')
+    else:
+        print('neck left closed (back view or collar edge not found)', nin, '/', len(pts))
 # leftover hanger clips: narrow vertical stubs in the hanger band vanish under a horizontal opening
 if 'y_cut' in globals():
     band = slice(0, int(y_cut + wh * 0.6))
