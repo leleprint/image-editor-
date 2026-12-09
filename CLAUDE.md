@@ -33,6 +33,11 @@
   width 0.75 x logo, gap 0.07 x logo width (22.5 x 1.8 cm at a 30 cm logo; EasyWeed OK from ~21.5 cm wide,
   below that DTF).
   Same on t-shirt, raglan sweatshirt, long-sleeve and crop top.
+  Back logo vectorised from the client's JPG (no vector supplied): on black garments only WHITE + YELLOW
+  (black = shirt), yellow outline 3 mm at 30 cm around dogs + V, white tucked 0.8 mm under the yellow.
+  Production: back logo in DTF (white details < 1.5 mm even at 50 cm; yellow layer alone is vinyl-OK at 30 cm).
+  Front "Verona Dogs" (font unidentified, Bauhaus-style; use the outlined file): slits = 0.56% of its width,
+  so vinyl only from ~27 cm wide; heart-size (~10 cm) in DTF.
 
 ## Mockups
 - Default placements follow `imgedit/mockup/placements.py`; always state assumptions (garment size, bag size).
