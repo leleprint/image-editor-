@@ -35,7 +35,8 @@
   Same on t-shirt, raglan sweatshirt, long-sleeve and crop top.
   Back logo vectorised from the client's JPG (no vector supplied): on black garments only WHITE + YELLOW
   (black = shirt), yellow outline 2.2 mm at 30 cm around dogs + V (client asked thinner than 3 mm), white tucked 0.8 mm under the yellow.
-  Eyes: iris fully inside the almond so each eye white is ONE closed piece; highlight = separate ~1 mm dot inside the pupil (client wants it detached).
+  Eyes: big iris, only a thin (~0.3 mm) white line closes it above/below (eye white = ONE piece, do not over-fill with white); highlight = separate ~1 mm dot inside the pupil.
+  Muzzle: ring outline smooth, no notches; no extra whisker tick on the right dog; whiskers stop ~0.8 mm before the nose.
   Production: back logo in DTF (white details < 1.5 mm even at 50 cm; yellow layer alone is vinyl-OK at 30 cm).
   Front "Verona Dogs" (font unidentified, Bauhaus-style; use the outlined file): slits = 0.56% of its width,
   so vinyl only from ~27 cm wide; heart-size (~10 cm) in DTF.
