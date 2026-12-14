@@ -41,6 +41,12 @@
   Front "Verona Dogs" (font unidentified, Bauhaus-style; use the outlined file): slits = 0.56% of its width,
   so vinyl only from ~27 cm wide; heart-size (~10 cm) in DTF.
 
+- Zahircocker (order #94565, Ferrara, 52 bags): Stamina BO7114 Hamelin black drawstring bag 34x42 cm, graphic 30 x 27.4 cm
+  centred ~8 cm below the drawstring; printable vinyl + cut made in-house (shop draws the cut line itself: deliver only the
+  clean transparent PNG, no bleed/outline). Lettering = 21.webp shapes by colour coverage (its alpha spills past the letters),
+  flat cream #FAEBB8 / orange #FB8501, outlines retraced smooth; illustration edge premultiplied to black (no light rim);
+  brown floor under the dogs removed, shoes and the orange dog's paws kept.
+
 ## Mockups
 - Default placements follow `imgedit/mockup/placements.py`; always state assumptions (garment size, bag size).
 - Always keep pixels outside the logo identical to the product photo (verified by the engine).
