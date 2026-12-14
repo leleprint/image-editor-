@@ -49,9 +49,11 @@
   brown floor under the dogs removed, shoes and the orange dog's paws kept.
 
 - Boys Gazzo (crest "2005 / BOYS GAZZO", ONLINE use only, not print): original = low-res JPG (tip cut by the frame);
-  ChatGPT's "vector" was a WEBP raster with white hairlines, wobbly edges and a blunt tip. Rebuilt as true SVG:
-  symmetric border traced from the original + pointed tip extrapolated, parallel diagonal band (~-20.4 deg),
-  5 straight red stripes, text/ball shapes retraced smooth. Colours red #D6241F, black #1E1A1B, white.
+  ChatGPT's "vector" was a WEBP raster (white hairlines, wobbly edges, blunt tip, A/Z of GAZZO almost touching).
+  Rebuilt as true SVG: outer border = Bezier fit of the original, symmetric, pointed tip; inner border = exact
+  offset (ring 62.8 px of 1875 = constant thickness); parallel diagonal band (~-20.4 deg) + 5 straight red stripes;
+  text = Libre Franklin ExtraBold 800 (OFL, best of 15 fonts) fitted letter by letter, letters >= ~9 px apart;
+  ball = perfect circle + straight-sided patches (continuous seams). Colours red #D6241F, black #1E1A1B, white.
 
 ## Mockups
 - Default placements follow `imgedit/mockup/placements.py`; always state assumptions (garment size, bag size).
