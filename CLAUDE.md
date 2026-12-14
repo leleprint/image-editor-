@@ -52,7 +52,8 @@
   ChatGPT's "vector" was a WEBP raster (white hairlines, wobbly edges, blunt tip, A/Z of GAZZO almost touching).
   Rebuilt as true SVG: outer border = Bezier fit of the original, symmetric, pointed tip; inner border = exact
   offset (ring 62.8 px of 1875 = constant thickness); parallel diagonal band (~-20.4 deg) + 5 straight red stripes;
-  text = Libre Franklin ExtraBold 800 (OFL, best of 15 fonts) fitted letter by letter, letters >= ~9 px apart;
+  text = Libre Franklin ExtraBold 800 (OFL) fitted letter by letter; G, A and 5 are NOT font glyphs (client rejected
+  the font versions): traced from the original and regularised; letters >= ~8 px apart;
   ball = perfect circle + straight-sided patches (continuous seams). Colours red #D6241F, black #1E1A1B, white.
 
 ## Mockups
