@@ -48,6 +48,11 @@
   flat cream #FAEBB8 / orange #FB8501, outlines retraced smooth; illustration edge premultiplied to black (no light rim);
   brown floor under the dogs removed, shoes and the orange dog's paws kept.
 
+- Boys Gazzo (crest "2005 / BOYS GAZZO", ONLINE use only, not print): original = low-res JPG (tip cut by the frame);
+  ChatGPT's "vector" was a WEBP raster with white hairlines, wobbly edges and a blunt tip. Rebuilt as true SVG:
+  symmetric border traced from the original + pointed tip extrapolated, parallel diagonal band (~-20.4 deg),
+  5 straight red stripes, text/ball shapes retraced smooth. Colours red #D6241F, black #1E1A1B, white.
+
 ## Mockups
 - Default placements follow `imgedit/mockup/placements.py`; always state assumptions (garment size, bag size).
 - Always keep pixels outside the logo identical to the product photo (verified by the engine).
