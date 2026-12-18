@@ -70,6 +70,10 @@
   white table): remove all of it, keep only the garment, edge may be trimmed a few mm
   (`tools/instagram/scontorna_capo.py`; wood is found by its brown-orange colour, so check brown garments by hand).
   Gadgets: always remove the whole background, including inside rings; drop pieces cut by the photo edge.
+  Client may send photos with their own contour already cut out (transparent line, shown white): keep only what is
+  inside it (close small gaps in the line), then still remove leftover stand/table/green inside.
+  ALWAYS straighten the product before composing: rotate a few degrees until it is level (long straight edges,
+  piping, seams; print text as a check); products shot sideways are turned so the print reads horizontally.
 - Caption (Italian), as in the shop's own posts: emoji hook line; "Per <Cliente> abbiamo realizzato ..."
   (products, colours, technique); one line on the benefit; emoji bullet list; "✅ Anche pochi pezzi",
   "✅ Configuri tutto online su leleprint.com"; question to the reader; "📩 Scrivici per un preventivo!",
