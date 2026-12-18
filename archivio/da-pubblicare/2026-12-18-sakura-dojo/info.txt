@@ -1,0 +1,9 @@
+Cliente (dalla stampa): Sakura Dojo (dojo di arti marziali; maglietta blu navy, stampa gialla)
+Tipo: carosello di 2 (fronte con logo sakura "道場桜 SAKURA DOJO", retro con kanji verticali 一期一会)
+Immagini: 1080x1080 gia' pronte (scontornate in automatico, raddrizzate, sfondo LeLePrint). Non modificarle.
+Approvato da Filippo: in automatico (regola 18/12/2026 "non chiedermi ogni volta il permesso");
+  le immagini sono state mandate a Filippo insieme: se chiede modifiche aggiorno questa cartella, rileggila prima di pubblicare.
+Didascalia: NON inclusa, scrivila tu con le tue regole social (niente nome cliente, niente tecnica,
+niente link, solo affermazioni verificate, hashtag minuscoli). Il nome del cliente qui sopra e' solo per riferimento.
+Nota: 一期一会 (ichi-go ichi-e) = "un'unica occasione, un unico incontro", se vuoi citarlo.
+Salva la didascalia usata in didascalia.txt in questa cartella prima di spostarla in archivio/pubblicati/.
