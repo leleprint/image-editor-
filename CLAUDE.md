@@ -89,7 +89,10 @@
   approves a post, put it in `archivio/da-pubblicare/<yyyy-mm-dd>-<cliente>/` (numbered images, didascalia.txt,
   info.txt: type, order, client, technique, tag or NO tag, approval), commit + push, then send_message to the
   "Site Manager" session saying what to publish. It reports back with PUBBLICATO.txt / PROBLEMA.txt in the folder.
-  Never queue a post Filippo has not approved.
+  Fully automatic (Filippo, 18/12/2026: "non chiedermi ogni volta il permesso"): when posts are ready, queue them,
+  push and notify Site Manager straight away, without asking. Send Filippo the images at the same time; if he asks
+  for a change, fix it and update the queue folder (Site Manager re-reads it before publishing).
+  Do not ask Filippo for technique, city or handle: Site Manager knows them.
 
 ## Final delivery (ALWAYS, at the end of every job)
 When a job is finished, without being asked, build ONE folder named after the client
