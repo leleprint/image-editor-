@@ -3106,3 +3106,36 @@ Ho aggiornato le immagini nelle cartelle di pubblicazione (daruma-dojo, ian-inke
 
 ------------------------------------------------------------
 
+TU  [2026-12-18 22:52]
+ai fronti delle maglie togli l'artefatto rimasto dove c'è l'etichetta
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 22:53]
+Sto togliendo le etichette rovesciate e i cartellini dall'interno del collo (74 e 80), riprendendo la trama del tessuto accanto.
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 22:54]
+Sto aprendo il collo nei fronti come nei post già pubblicati: taglio lungo il bordo interno della costina davanti. Prima rilevo il bordo su ogni maglia.
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 22:55]
+Polo quasi a posto: tolgo il pezzetto nero rimasto in fondo alla V e due puntine sui bordi.
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 22:56]
+I 6 fronti adesso hanno il collo aperto come nei post già pubblicati: interno della schiena, etichetta e retro del collo sono tutti tolti.
+
+- **Magliette (76, 72, 74, 80, 62):** ho tagliato lungo il bordo interno della costina davanti, che resta intera. Sulla 74 è sparita anche la sagoma lasciata dal tentativo di coprire l'etichetta.
+- **Polo (67):** ho tolto solo il nero interno della V fra le punte del colletto. Il colletto alzato resta. Sul bordo del colletto, a sinistra, è rimasta una tacchetta minima.
+- **Retri e gadget:** non li ho toccati.
+
+Ho aggiornato le immagini nelle cartelle daruma-dojo, ian-inker, babygym-doremi e why-not-bed-and-breakfast. Ho anche aggiunto la regola in CLAUDE.md, così le prossime magliette davanti escono già col collo aperto. Commit e push fatti.
+
+A Site Manager non ho ancora mandato niente: aspetto il tuo "ok" o "manda".
+
+------------------------------------------------------------
+
