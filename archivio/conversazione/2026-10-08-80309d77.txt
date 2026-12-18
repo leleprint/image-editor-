@@ -2526,3 +2526,27 @@ Non serve che Site Manager provi lo script a mano: lo vedrai partire da solo all
 
 ------------------------------------------------------------
 
+TU  [2026-12-18 16:44]
+ok, questo collegamento l'ho fatto perchè voglio che quando fai i file dei prodotti e tutto sia collegato a site manager che gestisce i social e tutto cosi lui mette da solo direttamente i post, file e tutto quello su cui lavori
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 16:47]
+Ora quando prepari un prodotto con me, i post arrivano a Site Manager e li pubblica lui.
+
+**Come funziona**
+1. Quando approvi un post, lo metto in una "coda" sul progetto GitHub, nella cartella `archivio/da-pubblicare/`. Per ogni post ci sono:
+   - le immagini nell'ordine giusto;
+   - la didascalia;
+   - un file `info.txt` con cliente, tipo di post e tag da fare o da non fare.
+2. Avviso io Site Manager. Lui scarica la coda, pubblica il post e lo sposta in `archivio/pubblicati/` con il link.
+3. Se qualcosa va storto, lascia un file `PROBLEMA.txt` con il motivo. Io lo leggo da GitHub e te lo dico.
+
+Pubblico solo i post che hai approvato tu. Ho salvato questa regola nelle istruzioni del progetto, così vale anche per le prossime volte.
+
+**Primo post già mandato:** il carosello di Laboratorio Danza Verona con 4 immagini (borsa danza, borsa sportiva, pochette, gruppo di pochette) e la didascalia. Il messaggio a Site Manager è arrivato, ma non so ancora se il post è stato pubblicato. Se Site Manager ti chiede una conferma, dagliela dalla sua chat.
+
+Il cliente non viene taggato, perché il suo profilo Instagram non l'abbiamo ancora confermato. Se me lo mandi esatto con la @, lo aggiungo alla didascalia, ma solo se il post non è ancora uscito. Se è già pubblicato, il tag va aggiunto a mano su Instagram.
+
+------------------------------------------------------------
+
