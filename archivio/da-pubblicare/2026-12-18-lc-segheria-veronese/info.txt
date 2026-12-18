@@ -2,11 +2,8 @@ Cliente (dalla stampa): L&C Legno e Calore - Segheria Veronese Srl (t-shirt grig
 Tipo: post singolo
 Immagini: 1080x1080 gia' pronte (scontornate, raddrizzate, sfondo LeLePrint). Non modificarle.
 Approvato da Filippo: si' (18/12/2026).
-Didascalia: NON inclusa. Filippo dice che tecnica, citta', nome esatto del cliente e profilo Instagram li sai gia' tu:
-scrivila tu nel formato LeLePrint (riga gancio con emoji; "Per <Cliente> abbiamo realizzato ..." con prodotti, colori,
-tecnica; una riga sul vantaggio; elenco puntato con emoji; "✅ Anche pochi pezzi"; "✅ Configuri tutto online su
-leleprint.com"; domanda al lettore; "📩 Scrivici per un preventivo!"; "🌐 leleprint.com"; "📱 @leleprint_";
-hashtag CamelCase che iniziano con #LeLePrint, con nome cliente e citta'). Tecnica a intaglio = "vinile da intaglio".
-Tagga il cliente solo se conosci il profilo con certezza.
+Didascalia: NON inclusa, scrivila tu con le tue regole social (quelle in
+archivio/pubblicati/2026-12-18-laboratorio-danza-verona/PUBBLICATO.txt: niente nome cliente, niente tecnica,
+niente link, solo affermazioni verificate, hashtag minuscoli). Il nome del cliente qui sopra e' solo per riferimento.
 Salva la didascalia usata in didascalia.txt in questa cartella prima di spostarla in archivio/pubblicati/.
 

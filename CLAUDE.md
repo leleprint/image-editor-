@@ -74,11 +74,10 @@
   inside it (close small gaps in the line), then still remove leftover stand/table/green inside.
   ALWAYS straighten the product before composing: rotate a few degrees until it is level (long straight edges,
   piping, seams; print text as a check); products shot sideways are turned so the print reads horizontally.
-- Caption (Italian), as in the shop's own posts: emoji hook line; "Per <Cliente> abbiamo realizzato ..."
-  (products, colours, technique); one line on the benefit; emoji bullet list; "✅ Anche pochi pezzi",
-  "✅ Configuri tutto online su leleprint.com"; question to the reader; "📩 Scrivici per un preventivo!",
-  "🌐 leleprint.com", "📱 @leleprint_"; CamelCase hashtags starting #LeLePrint, incl. client name and city.
-  Technique wording: "vinile da intaglio". Ask for the client's Instagram handle before tagging; never guess it.
+- Captions are written by Site Manager with its social rules (approved by Filippo 18/12/2026, see
+  archivio/pubblicati/2026-12-18-laboratorio-danza-verona/PUBBLICATO.txt): never the client's name in text or
+  hashtags, never print-technique names (except offer posts), no links ("👉 Link nel profilo"), only verified claims,
+  5-8 lowercase hashtags incl. #leleprint #lavorirealizzati. Never tag a client unless the handle is confirmed.
 
 ## Archive (automatic, so the user's local Claude Code sees everything)
 - `.claude/settings.json` hooks do it, the user never sends anything by hand:
