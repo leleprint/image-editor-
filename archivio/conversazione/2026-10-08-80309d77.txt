@@ -2636,3 +2636,17 @@ Resta da autorizzare questo salvataggio, così d'ora in poi i post partono da so
 
 ------------------------------------------------------------
 
+CLAUDE  [2026-12-18 17:00]
+I've saved the change, and it's already on GitHub.
+
+From now on, when you send me product photos:
+1. I cut them out, straighten them and compose the posts.
+2. I put them in the queue and let Site Manager know without asking you. At the same time I send you the images, so you can see them.
+3. If you want a correction, tell me and I'll update the queue before it goes out.
+
+Saving to GitHub, running my scripts and messaging Site Manager are now allowed for good, both here and on your PC. The permissions file is read when a session opens, so the change takes full effect from your next chat.
+
+A permission prompt may still show up for actions the safety system treats as sensitive, such as changing permissions or publishing private data. Those can't be switched off from here. If Site Manager also asks you for confirmations on the PC, that has to be set up in its own chat.
+
+------------------------------------------------------------
+
