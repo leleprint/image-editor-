@@ -2808,3 +2808,37 @@ Mandami pure altre foto, anche senza contorno: ora il ritaglio pulito lo faccio 
 
 ------------------------------------------------------------
 
+TU  [2026-12-18 21:19]
+[immagine allegata]
+[immagine allegata]
+[immagine allegata]
+[immagine allegata]
+[immagine allegata]
+[immagine allegata]
+[immagine allegata]
+[immagine allegata]
+[immagine allegata]
+[immagine allegata]
+[immagine allegata]
+[immagine allegata]
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 21:19]
+Queste 12 foto sono uguali, pixel per pixel, a quelle che mi avevi già mandato (31–42). I post fatti con quelle sono già tutti programmati da Site Manager:
+
+| Data (ore 18:00) | Post |
+|---|---|
+| mar 22/12 | EVOCA, carosello di 3 |
+| sab 26/12 | Blackgym, carosello di 3 |
+| mar 29/12 | Rumbling, carosello di 3 |
+| sab 02/01 | L&C |
+| mar 05/01 | 50° Anniversario Italia |
+| sab 09/01 | Attenti alla padrona |
+
+Le hai rimandate perché vuoi che le rifaccia con lo stesso controllo del contorno usato sulle Sakura Dojo (spalle, maniche e lati puliti e continui)? In quel caso ricontrollo bordo per bordo, ti mando le versioni nuove e aggiorno i post nelle cartelle dei pubblicati. Site Manager poi dovrebbe sostituire le immagini nei post già programmati.
+
+Le rifaccio tutte con il controllo del contorno pulito, oppure erano un invio doppio per sbaglio?
+
+------------------------------------------------------------
+
