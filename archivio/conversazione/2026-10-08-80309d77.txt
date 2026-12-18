@@ -2650,3 +2650,13 @@ A permission prompt may still show up for actions the safety system treats as se
 
 ------------------------------------------------------------
 
+TU  [2026-12-18 17:09]
+ok
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 17:09]
+Perfetto, mandami le foto dei prodotti quando vuoi.
+
+------------------------------------------------------------
+
