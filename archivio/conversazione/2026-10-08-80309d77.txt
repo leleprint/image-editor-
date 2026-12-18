@@ -2414,3 +2414,56 @@ Gli automatismi su GitHub funzionano solo se il PC può caricarci file, cioè se
 
 ------------------------------------------------------------
 
+TU  [2026-12-18 16:37]
+come scarico?
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 16:38]
+Si fa una volta sola, in circa 10 minuti. Su Windows servono tre programmi e poi quattro comandi. Su Mac ti scrivo in fondo cosa cambia.
+
+**1. Installa i programmi (Windows)**
+- **Git**: da https://git-scm.com/download/win scarica e installa, lasciando tutte le opzioni come sono.
+- **Python**: da https://www.python.org/downloads/ scarica e installa. All'inizio spunta **"Add python.exe to PATH"**: serve per gli automatismi.
+- **Claude Code**: apri **PowerShell** (cercalo nel menu Start) e incolla:
+  ```
+  irm https://claude.ai/install.ps1 | iex
+  ```
+
+**2. Scarica il progetto**
+Chiudi e riapri PowerShell, poi incolla una riga alla volta:
+```
+cd $HOME\Documents
+git clone https://github.com/leleprint/image-editor-.git
+cd image-editor-
+git checkout claude/image-editing-system-njykuh
+```
+Al `git clone` si apre il browser per entrare su GitHub: accedi con l'account che possiede `leleprint`. Il collegamento resta salvato, e così anche gli automatismi possono caricare i file.
+
+**3. Avvia Claude**
+```
+claude
+```
+- La prima volta ti chiede di accedere con il tuo account Claude.
+- Poi ti chiede se fidarti della cartella e delle sue impostazioni: rispondi **sì**, altrimenti gli automatismi non partono.
+
+**Le volte successive** apri PowerShell e scrivi:
+```
+cd $HOME\Documents\image-editor-
+claude
+```
+Il resto (scaricare le novità e salvare chat e file) lo fa da solo.
+
+**Se hai un Mac:**
+- Apri l'app **Terminale**.
+- Git e Python di solito ci sono già. Se il Mac te lo propone, accetta l'installazione degli "strumenti per sviluppatori".
+- Per installare Claude Code usa questo comando al posto di quello di Windows:
+  ```
+  curl -fsSL https://claude.ai/install.sh | bash
+  ```
+- Nei comandi del punto 2 scrivi `cd ~/Documents` invece di `cd $HOME\Documents`.
+
+Se un passaggio ti dà errore, mandami una foto della schermata.
+
+------------------------------------------------------------
+
