@@ -2550,3 +2550,50 @@ Il cliente non viene taggato, perché il suo profilo Instagram non l'abbiamo anc
 
 ------------------------------------------------------------
 
+TU  [2026-12-18 16:49]
+[immagine allegata]
+[immagine allegata]
+[immagine allegata]
+[immagine allegata]
+[immagine allegata]
+[immagine allegata]
+[immagine allegata]
+[immagine allegata]
+[immagine allegata]
+[immagine allegata]
+[immagine allegata]
+[immagine allegata]
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 16:51]
+Sto calcolando l'inclinazione di ogni capo per raddrizzarlo, poi compongo i post.
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 16:52]
+Ho preparato i post per tutte le 12 foto: ogni capo è scontornato e raddrizzato. Ho diviso i post per cliente in base a quello che è stampato sui capi.
+
+| Cliente (dalla stampa) | Post | Sfondo |
+|---|---|---|
+| **EVOCA** | 3: polo fronte, polo retro, dettaglio logo | nero (capo chiaro) |
+| **50° Anniversario Italia** | 1: telo/bandiera | nero |
+| **L&C Legno e Calore – Segheria Veronese Srl** | 1: t-shirt grigia | nero |
+| **"Attenti alla padrona"** | 1: t-shirt arancione | bianco |
+| **Rumbling** (sponsor Bar Roma Isola Rizza, Farmacia Bellini, Gridetti, MF) | 3: fronte, retro n. 32, lato | bianco |
+| **Blackgym Fitness** | 3: bianca fronte, nera fronte, nera retro con QR | bianco / nero |
+
+Cosa ho fatto in alcuni casi:
+- **50° Anniversario:** nella foto era girato di lato, l'ho ruotato così la scritta si legge dritta.
+- **Rumbling di lato:** la foto è scattata di tre quarti, quindi non l'ho raddrizzata.
+- **Dettaglio EVOCA:** la foto da vicino non aveva il contorno, quindi è la foto originale senza scontorno né sfondo della casa. Va contro la regola dei post e serve il tuo ok per tenerla. Se non ti piace, la tolgo e il carosello resta di 2 foto.
+
+Non ho ancora messo niente nella coda di Site Manager: pubblico solo dopo il tuo ok. Per ogni cliente mi servono:
+1. **Tecnica:** vinile da intaglio, DTF o altro? Per esempio la chiave oro di EVOCA, gli sponsor colorati di Rumbling e il logo "rovinato" di Blackgym.
+2. **Città e nome esatto del cliente**, in particolare per "50° Anniversario Italia" (di cosa?), la maglia "Attenti alla padrona" e Rumbling (squadra di che sport?).
+3. **Profili Instagram da taggare.** Sulla maglia Blackgym c'è stampato @blackgymfitness: lo uso? Per gli altri mandami i profili esatti, oppure li pubblico senza tag.
+
+Appena mi rispondi preparo le didascalie e mando i post approvati a Site Manager.
+
+------------------------------------------------------------
+
