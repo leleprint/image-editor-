@@ -2766,3 +2766,31 @@ Mando il post Sakura Dojo a Site Manager?
 
 ------------------------------------------------------------
 
+TU  [2026-12-18 17:19]
+perfetta, c'è un blur in alto per il retro, ma non è fatto malissimo, magari fallo meglio
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 17:20]
+La differenza è netta: il blu della maglia ha B-R tra 18 e 25, i pomelli tra -15 e 4. Tolgo solo quei pixel e non ricostruisco nulla.
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 17:21]
+Adesso è pulito: solo tessuto vero, contorno liscio e niente sfocatura. Compongo, aggiorno la coda e ti mando le immagini.
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 17:21]
+Ti ho mandato le immagini rifatte. Ora resta solo la maglietta vera e la sfocatura in alto sul retro è sparita.
+
+Il blu della maglia e il nero dei pomelli sono vicini, ma si separano bene. Ho tolto i pomelli pixel per pixel e dove c'erano non ho ricostruito niente. In quel punto il contorno segue il bordo reale del tessuto, lisciato in modo che resti pulito e continuo, come sui lati e sulle maniche.
+
+Le immagini nella coda di pubblicazione sono aggiornate. La regola "solo tessuto vero, niente ricostruzione" è salvata nelle istruzioni, così la prossima volta la applico subito.
+
+Site Manager non è ancora avvisato.
+
+Se ti vanno bene così, mando il post Sakura Dojo a Site Manager da programmare?
+
+------------------------------------------------------------
+
