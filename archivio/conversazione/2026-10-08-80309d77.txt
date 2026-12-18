@@ -2467,3 +2467,27 @@ Se un passaggio ti dà errore, mandami una foto della schermata.
 
 ------------------------------------------------------------
 
+TU  [2026-12-18 16:39]
+manda tutto a site manager qua che fa da solo
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 16:39]
+Hai autorizzato, adesso mando le istruzioni a Site Manager.
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 16:40]
+Ho mandato tutte le istruzioni alla chat **Site Manager** sul tuo PC, e il messaggio è arrivato. Le ho chiesto di:
+
+1. controllare che sul PC ci siano Git e Python, e installarli se mancano;
+2. scaricare il progetto in Documenti, nel branch giusto, e verificare che possa caricare su GitHub con il tuo account;
+3. controllare che l'automatismo funzioni anche su Windows, compreso il punto in cui Windows salva le immagini che incolli in chat;
+4. confermare la fiducia nelle impostazioni del progetto, così gli automatismi partono da soli.
+
+Quando avrà finito mi risponde qui, e io ti dico com'è andata e se resta qualcosa da fare.
+
+Se chiede a te un'autorizzazione, per esempio installare un programma o fidarsi della cartella, approva dalla chat di Site Manager.
+
+------------------------------------------------------------
+
