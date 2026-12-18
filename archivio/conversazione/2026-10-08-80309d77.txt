@@ -2660,3 +2660,54 @@ Perfetto, mandami le foto dei prodotti quando vuoi.
 
 ------------------------------------------------------------
 
+TU  [2026-12-18 17:11]
+ora che hai visto come voglio l'edit
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 17:11]
+Ho sistemato lo strumento che raddrizza i prodotti. Adesso provo da solo con le due magliette Sakura Dojo, senza il tuo contorno.
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 17:14]
+Sto finendo lo scontorno automatico delle due Sakura Dojo; ora compongo i post.
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 17:14]
+I post vengono bene. Li metto in coda per Site Manager e salvo lo strumento.
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 17:14]
+Site Manager ha già preso tutti e 6 i post in coda. Controllo cosa ha scritto.
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 17:15]
+Mi sono fermato. Il messaggio a Site Manager non è partito: l'hai rifiutato tu, quindi i due post Sakura Dojo non sono ancora programmati.
+
+Le due immagini sono però già in coda su GitHub, nella cartella `archivio/da-pubblicare/2026-12-18-sakura-dojo/`. Se Site Manager la guarda da solo potrebbe prenderle anche senza avviso, quindi se vuoi bloccarle la tolgo dalla coda.
+
+Le immagini ti sono arrivate sopra:
+- **01:** fronte con il logo sakura;
+- **02:** retro con i kanji;
+- scontorno, raddrizzatura e sfondo li ho fatti da solo, senza un tuo contorno.
+
+Nel frattempo ho controllato la coda di prima. Site Manager ha già programmato tutti e 6 i post su Facebook e Instagram, 2 a settimana (martedì e sabato alle 18:00):
+
+| Data | Post |
+|---|---|
+| sab 19/12 | Laboratorio Danza Verona |
+| mar 22/12 | EVOCA |
+| sab 26/12 | Blackgym |
+| mar 29/12 | Rumbling |
+| sab 02/01 | L&C |
+| mar 05/01 | 50° Anniversario Italia |
+| sab 09/01 | Attenti alla padrona |
+
+Dimmi cosa vuoi: correggo qualcosa nelle immagini, le tolgo dalla coda o le mando a Site Manager così come sono?
+
+------------------------------------------------------------
+
