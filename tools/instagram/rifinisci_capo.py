@@ -40,6 +40,7 @@ def run(src,dst):
   a=np.array(Image.open(src).convert('RGBA')); orig=(a[...,3]>128).astype(np.uint8)
   m=orig.copy(); H,W=m.shape
   K,sh=knobs_of(a,m)
+  if NOKNOBS: K[:]=0
   hsv=cv2.cvtColor(np.ascontiguousarray(a[...,:3]),cv2.COLOR_RGB2HSV); Hh,S,V=hsv[...,0],hsv[...,1],hsv[...,2]
   rgbi=a[...,:3].astype(int); R_,G_,B_=rgbi[...,0],rgbi[...,1],rgbi[...,2]
   inner=cv2.erode(m,np.ones((25,25),np.uint8))>0
@@ -118,8 +119,10 @@ def run(src,dst):
   rgb=np.clip(rgb,0,255).astype(np.uint8)
   im=Image.fromarray(np.dstack([rgb,al])); im=im.crop(im.getbbox()); im.save(dst)
 
-WOOD=True
+WOOD=True; NOKNOBS=False
 if __name__=='__main__':
   # --senza-legno: wood already removed upstream (dark-garment key); printed motifs on the edge may look like wood
   if '--senza-legno' in sys.argv: WOOD=False; sys.argv.remove('--senza-legno')
+  # --senza-pomelli: hooks already handled by spalle_capo.py
+  if '--senza-pomelli' in sys.argv: NOKNOBS=True; sys.argv.remove('--senza-pomelli')
   run(sys.argv[1],sys.argv[2])
