@@ -2893,3 +2893,118 @@ Se più foto sono dello stesso prodotto, come fronte e retro, le metto insieme i
 
 ------------------------------------------------------------
 
+TU  [2026-12-18 21:26]
+[immagine allegata]
+[immagine allegata]
+[immagine allegata]
+[immagine allegata]
+[immagine allegata]
+[immagine allegata]
+[immagine allegata]
+[immagine allegata]
+[immagine allegata]
+[immagine allegata]
+[immagine allegata]
+[immagine allegata]
+[immagine allegata]
+[immagine allegata]
+[immagine allegata]
+[immagine allegata]
+[immagine allegata]
+[immagine allegata]
+[immagine allegata]
+[immagine allegata]
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 21:26]
+Sono 20 foto, le divido per lavoro:
+
+- **Daruma Dojo:** 73, 74, 76 + dettaglio 57
+- **ODA Mantova:** 58, 59, 60, 61
+- **BabyGym DoReMi:** 62, 63
+- **Why Not B&B:** 64, 65, 69 + dettagli 66, 68 e polo 67
+- **Afrodite Arte Verona:** 70, 71
+- **ian_inker:** 72, 75
+
+Parto con lo scontorno automatico su tutte e poi controllo i bordi una per una.
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 21:27]
+Ricevute anche queste 3 (Daruma rossa dettaglio, maglia nera con la tigre, Daruma bianca retro). Le aggiungo al gruppo Daruma Dojo e lancio lo scontorno sulle magliette.
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 21:31]
+My sed broke the script; I'll rewrite it cleanly.
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 21:33]
+Quasi a posto le nere: sto sistemando gli ultimi bordi della ian_inker (i tortellini sul bordo venivano tagliati), poi passo agli zaini, borracce, ombrelli ecc.
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 21:34]
+Le magliette bianche ora sono pulite. Controllo la parte alta della ian_inker retro, poi passo ai gadget.
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 21:35]
+Sto scontornando i gadget (ombrelli quasi pronti, poi zaini, borraccia, asciugamano, borse).
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 21:37]
+Gadget quasi finiti: ombrelli, borraccia, asciugamano, borse a posto; sto sistemando zaino 59 e sacca 71.
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 21:38]
+Ultimi due gadget (zaino 59 e sacca 71) li scontorno con un contorno guidato, perché stanno sopra il legno del servomuto.
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 21:39]
+Sto togliendo gli ultimi pezzi del vassoio dietro i manici della borsa Afrodite, poi compongo tutti i post.
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 21:39]
+Scontorni pronti. Ora compongo i post 1080x1080 sullo sfondo della casa.
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 21:40]
+Ultimi ritocchi ai bordi degli zaini (residui di verde/legno sul lato destro), poi ti mando tutto.
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 21:41]
+Tutti i 21 post sono composti. Li metto in coda per cliente e te li mando.
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 21:43]
+Ho preparato i post con tutte le 24 foto: 23 sono nei caroselli, la 64 (ombrello in verticale) l'ho lasciata fuori perché è un doppione degli altri due ombrelli. Te li ho mandati qui sopra.
+
+**I 6 caroselli (1080x1080, sfondo LeLePrint, prodotti scontornati e raddrizzati):**
+- **Daruma Dojo (8 immagini):** nera fronte, nera retro con la tigre, le due bianche con i kanji (一期一会 e anche l'ultima che mi hai mandato, 一意専心), retro col Daruma sul ciliegio + primo piano, retro col Daruma rosso + primo piano.
+- **ODA Mantova (4):** due zaini, borraccia, asciugamano ricamato.
+- **BabyGym DoReMi (2):** maglietta e shopper.
+- **Why Not B&B (5):** ombrello grande, ombrello pieghevole, primo piano del logo sull'ombrello, polo, primo piano del logo sulla polo.
+- **Afrodite Arte Verona (2):** shopper nera e sacca.
+- **ian_inker (2):** maglietta fronte e retro.
+
+**Cose da sapere:**
+- Sulle magliette e polo nere il metodo vecchio mangiava i bordi. Ho fatto uno scontorno apposta per i capi scuri: ora le spalle e i lati sono continui e i tortellini sul bordo non vengono più tagliati.
+- Sulla sacca Afrodite e sullo zaino ODA con la tracolla ho tolto i cordini e la tracolla che pendevano sopra il legno del servomuto: non si riuscivano a separare puliti. Resta solo il corpo della borsa e dello zaino.
+- Nei primi piani ho tagliato l'inquadratura per non far vedere il verde.
+
+Ho messo i 6 caroselli in coda in `archivio/da-pubblicare/` e salvato tutto (commit 5ea4e8d), compresi i nuovi strumenti per i capi scuri e i gadget.
+
+**Site Manager non l'ho ancora avvisato:** il messaggio è stato rifiutato dal permesso e non l'ho rimandato. Dimmi "manda" e lo avviso, oppure dimmi cosa vuoi cambiare prima.
+
+------------------------------------------------------------
+
