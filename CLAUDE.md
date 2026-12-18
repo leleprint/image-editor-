@@ -80,6 +80,9 @@
   --senza-legno --senza-pomelli -> orlo_scuro_fondo.py (strips grey/brown fringe; STUB=<px> also cuts narrow black
   wheel stubs). Check the hem brightened x4 on magenta; if wheels are still glued to it, trace the real hem by hand
   with orlo_a_mano.py (x,y polyline). Hem corners may really hang lower than the middle: compare with the photo.
+  FRONT views: the neck is always OPEN like the published posts: inside back, label and back band seen through the
+  collar are removed, cut along the inner edge of the front rib (tools/instagram/apri_collo.py; polo: remove only the
+  dark inside of the V between the standing collar wings). Never clone/paint over a label.
   Gadgets on the stand: scontorna_gadget.py (green ratio/threshold, wood, LIM box for tray/hooks); bags over the wooden frame:
   scontorna_poligono.py with a hand polygon of the body (loose cords/straps over wood are dropped).
   Gadgets: always remove the whole background, including inside rings; drop pieces cut by the photo edge.
