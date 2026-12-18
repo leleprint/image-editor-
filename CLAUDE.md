@@ -72,6 +72,10 @@
   Without a client contour: scontorna_capo.py -> straighten -> `tools/instagram/rifinisci_capo.py` (hanger knobs found by shape, removed by colour:
   keep ONLY the real garment, never rebuild/inpaint fabric (blurry); outline CLEAN and CONTINUOUS on shoulders, sleeves and both
   sides: no steps, bites or spikes; Filippo rejected ragged shoulders). Check every edge on magenta before composing.
+  DARK garments (black/navy): scontorna_capo_scuro.py instead of scontorna_capo.py (garment = dark & not green; prints on the edge kept;
+  stand below the hem cut), then rifinisci_capo.py --senza-legno (printed motifs like tortellini look like wood).
+  Gadgets on the stand: scontorna_gadget.py (green ratio/threshold, wood, LIM box for tray/hooks); bags over the wooden frame:
+  scontorna_poligono.py with a hand polygon of the body (loose cords/straps over wood are dropped).
   Gadgets: always remove the whole background, including inside rings; drop pieces cut by the photo edge.
   Client may send photos with their own contour already cut out (transparent line, shown white): keep only what is
   inside it (close small gaps in the line), then still remove leftover stand/table/green inside.

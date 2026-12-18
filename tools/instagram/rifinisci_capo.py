@@ -11,23 +11,26 @@ import numpy as np, cv2
 from PIL import Image
 from scipy.ndimage import gaussian_filter1d
 def knobs_of(a,m):
+  """Hanger knobs / hooks = narrow columns sticking up out of the shoulder line (found by SHAPE):
+  1-D grey closing of the top profile fills those narrow 'valleys'; everything above the closed profile goes."""
+  from scipy.ndimage import grey_closing
   H,W=m.shape; rows=m.sum(1); top=np.nonzero(rows)[0][0]
   sh=top+np.argmax(rows[top:]>0.6*rows.max())
-  t=np.where(m.any(0),m.argmax(0),H).astype(int); K=np.zeros_like(m); x=1
-  while x<W-6:
-    if t[x-1]-t[min(x+5,W-1)]>40:          # sudden rise = left side of a knob
-      xa=x
-      for xb in range(xa+20,min(xa+220,W-6)):
-        if t[xb+5]-t[xb-1]>40: break
-      else: x+=1; continue
-      while t[xb+1]-t[xb]<25 and xb<W-2: xb+=1
-      xb+=1
-      lev=max(t[xa-4],t[xb+4])+12
-      K[:lev,max(xa-14,0):xb+15]=1; print(' knob cols',xa,xb,'to row',lev); x=xb+1
-    else: x+=1
-  # inside the knob blocks keep only real fabric: navy has B-R ~20, the black/grey knobs ~0
+  t=np.where(m.any(0),m.argmax(0),H).astype(int)
+  wk=int(0.35*W)|1
+  tc=grey_closing(t,size=wk)
+  K=np.zeros_like(m)
+  for x in np.nonzero(tc-t>12)[0]:
+    K[:tc[x]+6,x]=1
+  K&=m
+  # knob colour differs from the garment (e.g. navy B-R ~20 vs black knob ~0): also drop knob-coloured pixels just below
   rgb=a[...,:3].astype(int); br=cv2.medianBlur(np.clip(rgb[...,2]-rgb[...,0]+128,0,255).astype(np.uint8),5).astype(int)-128
-  K&=m; K=(K>0)&(br<11)
+  inner=cv2.erode(m,np.ones((25,25),np.uint8))>0
+  gbr=np.median(br[inner]); dark=rgb.max(-1)<75
+  if K.any() and gbr>10:
+    zone=cv2.dilate(K,np.ones((40,40),np.uint8))>0
+    K|=(zone&m.astype(bool)&(br<11)&dark).astype(np.uint8)
+  if K.any(): print(' knobs/hooks removed, cols',np.nonzero(K.any(0))[0][[0,-1]])
   K=cv2.morphologyEx(K.astype(np.uint8),cv2.MORPH_CLOSE,np.ones((5,5),np.uint8))
   return cv2.dilate(K,np.ones((5,5),np.uint8)),sh
 def hermite(p0,p1,t0,t1,n):
@@ -38,13 +41,25 @@ def run(src,dst):
   m=orig.copy(); H,W=m.shape
   K,sh=knobs_of(a,m)
   hsv=cv2.cvtColor(np.ascontiguousarray(a[...,:3]),cv2.COLOR_RGB2HSV); Hh,S,V=hsv[...,0],hsv[...,1],hsv[...,2]
-  off=((Hh<95)|(Hh>135)|(S<45))&(m>0); off[:sh+int(.05*H)]=0
-  off&=~((V>120)&(S>120)&(Hh>15)&(Hh<40))
+  rgbi=a[...,:3].astype(int); R_,G_,B_=rgbi[...,0],rgbi[...,1],rgbi[...,2]
+  inner=cv2.erode(m,np.ones((25,25),np.uint8))>0
+  Lg=np.median(V[inner])
+  ys_=np.nonzero(m.any(1))[0]; y0_,y1_=ys_[0],ys_[-1]
+  # residue of the set: green screen spill, wooden stand; on light garments also the dark stand/shadow under the hem
+  wood=((R_>1.45*G_)&(G_>1.05*B_)&(R_>45)&(np.abs(Hh.astype(int)-np.median(Hh[inner]))>8))
+  off=((G_>R_+10)&(G_>B_+4))|(wood if WOOD else False)
+  if Lg>150: 
+    band=np.zeros_like(m); band[int(y1_-0.15*(y1_-y0_)):]=1
+    off|=(V<Lg-70)&(band>0)
+  off&=(m>0); off[:sh]=0
+  if Lg>150:  # light garment: dark stand parts / hooks along ANY edge (prints never reach the outline)
+    off|=((V<Lg-90)&(m>0))
   off=cv2.morphologyEx(off.astype(np.uint8),cv2.MORPH_CLOSE,np.ones((7,7),np.uint8))
   edge=m-cv2.erode(m,np.ones((9,9),np.uint8))
   k,l,s,_=cv2.connectedComponentsWithStats(off,8)
   for i in range(1,k):
-    if 40<s[i,4]<0.03*m.sum() and edge[l==i].any(): m[l==i]=0
+    if 40<s[i,4]<0.06*m.sum() and edge[l==i].any(): m[l==i]=0
+  m[K>0]=0
   k,l,s,_=cv2.connectedComponentsWithStats(m,4); m=(l==1+np.argmax(s[1:,4])).astype(np.uint8)
   # fill small bites along the edge
   m=cv2.morphologyEx(m,cv2.MORPH_CLOSE,cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(21,21)))
@@ -103,4 +118,8 @@ def run(src,dst):
   rgb=np.clip(rgb,0,255).astype(np.uint8)
   im=Image.fromarray(np.dstack([rgb,al])); im=im.crop(im.getbbox()); im.save(dst)
 
-if __name__=='__main__': run(sys.argv[1],sys.argv[2])
+WOOD=True
+if __name__=='__main__':
+  # --senza-legno: wood already removed upstream (dark-garment key); printed motifs on the edge may look like wood
+  if '--senza-legno' in sys.argv: WOOD=False; sys.argv.remove('--senza-legno')
+  run(sys.argv[1],sys.argv[2])
