@@ -3049,3 +3049,60 @@ Le cartelle in `archivio/da-pubblicare/` hanno già le immagini nuove e ho salva
 
 ------------------------------------------------------------
 
+TU  [2026-12-18 21:51]
+ancora degli artefatti
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 21:53]
+Sto pulendo l'orlo in basso delle magliette nere (si vedeva il legno del servomuto sotto l'orlo).
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 21:55]
+Orli delle magliette nere puliti. Ora ricontrollo i bordi completi di ogni capo e gadget.
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 21:56]
+Sto rifinendo l'orlo della maglia nera 73 (resta un filo grigio del tavolo sotto l'orlo).
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 21:58]
+Sto ancora sistemando gli orli delle magliette nere (ruote nere del supporto sotto l'orlo). Controllo l'originale della 72.
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 21:59]
+Sto correggendo a mano l'orlo della 72 (pezzetti di legno e ruote del supporto).
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 22:00]
+Orli delle magliette nere sistemati. Ora controllo lo zaino 59 (bordo in alto a destra).
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 22:00]
+Ora aggiorno CLAUDE.md con il passaggio per l'orlo dei capi scuri e faccio commit + push.
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 22:00]
+I post corretti (quelli sopra) sono puliti.
+
+Gli artefatti erano sull'orlo in basso dei capi neri (le magliette 76, 78, 72, 73 e la polo 67). Sotto l'orlo erano rimasti pezzi del supporto:
+- la sbarra di legno;
+- le ruote nere;
+- il bordino grigio del tavolo.
+
+Li ho tolti tutti. Le stampe sono rimaste intere: kanji, tigre e tortellini. Gli angoli che nella foto pendono più in basso li ho lasciati così, perché sono il tessuto vero.
+
+- **72 (tortellini fronte):** ruote e legno erano attaccati all'orlo e il programma non riusciva a separarli. Ho ripassato l'orlo a mano seguendo la cucitura vera.
+- **Altri capi:** ho ricontrollato tutti i bordi degli altri capi (bianchi) e dei gadget e non ho trovato altri difetti evidenti.
+
+Ho aggiornato le immagini nelle cartelle di pubblicazione (daruma-dojo, ian-inker, why-not) e fatto commit e push. A Site Manager non ho mandato ancora niente: dimmi tu "ok" o "manda" quando ti vanno bene.
+
+------------------------------------------------------------
+
