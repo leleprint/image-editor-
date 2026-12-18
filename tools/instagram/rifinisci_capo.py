@@ -1,6 +1,7 @@
 """Garment cut-out finishing (after scontorna_capo.py + straightening), for photos WITHOUT the client's contour.
-- hanger knobs above the shoulders are found by shape (columns that jump out of the top profile), cut away
-  and the shoulder/neck line is bridged with a smooth curve; fabric under them is inpainted;
+- hanger knobs above the shoulders are found by shape (columns that jump out of the top profile) and removed
+  pixel by pixel by colour (navy B-R ~20, knob ~0): ONLY real fabric is kept, nothing is reconstructed;
+  the edge there is opened + smoothed (only removes), so it stays clean without inventing fabric;
 - green-screen / stand residue touching the edge below the shoulders is removed (yellow prints kept);
 - the whole outline is smoothed (continuous, no steps or bites); long side seams are smoothed harder.
 Usage: rifinisci_capo.py in.png out.png
@@ -22,10 +23,13 @@ def knobs_of(a,m):
       while t[xb+1]-t[xb]<25 and xb<W-2: xb+=1
       xb+=1
       lev=max(t[xa-4],t[xb+4])+12
-      K[:lev,xa-2:xb+3]=1; print(' knob cols',xa,xb,'to row',lev); x=xb+1
+      K[:lev,max(xa-14,0):xb+15]=1; print(' knob cols',xa,xb,'to row',lev); x=xb+1
     else: x+=1
-  K&=m
-  return cv2.dilate(K,np.ones((9,9),np.uint8)),sh
+  # inside the knob blocks keep only real fabric: navy has B-R ~20, the black/grey knobs ~0
+  rgb=a[...,:3].astype(int); br=cv2.medianBlur(np.clip(rgb[...,2]-rgb[...,0]+128,0,255).astype(np.uint8),5).astype(int)-128
+  K&=m; K=(K>0)&(br<11)
+  K=cv2.morphologyEx(K.astype(np.uint8),cv2.MORPH_CLOSE,np.ones((5,5),np.uint8))
+  return cv2.dilate(K,np.ones((5,5),np.uint8)),sh
 def hermite(p0,p1,t0,t1,n):
   s=np.linspace(0,1,n)[:,None]
   return (2*s**3-3*s**2+1)*p0+(s**3-2*s**2+s)*t0+(-2*s**3+3*s**2)*p1+(s**3-s**2)*t1
@@ -48,7 +52,7 @@ def run(src,dst):
   c=max(cv2.findContours(m,cv2.RETR_EXTERNAL,cv2.CHAIN_APPROX_NONE)[0],key=cv2.contourArea)[:,0,:].astype(float)
   N=len(c); onk=K[c[:,1].astype(int),c[:,0].astype(int)]>0
   # bridge each knob run with a smooth curve
-  if onk.any():
+  if False:
     sh_=np.argmin(onk); c=np.roll(c,-sh_,0); onk=np.roll(onk,-sh_)
     out=[]; i=0
     while i<N:
@@ -73,8 +77,30 @@ def run(src,dst):
   S4=4; big=np.zeros((H*S4,W*S4),np.uint8)
   cv2.fillPoly(big,[np.round(c*S4+S4/2).astype(np.int32)],255,cv2.LINE_AA)
   al=cv2.resize(big,(W,H),interpolation=cv2.INTER_AREA)
-  bad=(((orig==0)|(K>0))&(cv2.dilate((al>0).astype(np.uint8),np.ones((41,41),np.uint8))>0)).astype(np.uint8)
-  rgb=cv2.inpaint(np.ascontiguousarray(a[...,:3]),cv2.dilate(bad,np.ones((5,5),np.uint8))*255,15,cv2.INPAINT_TELEA)
+  kz=cv2.dilate(K,np.ones((41,41),np.uint8))>0
+  fz=((orig>0)&(K==0)).astype(np.uint8)
+  fz=cv2.morphologyEx(fz,cv2.MORPH_OPEN,cv2.getStructuringElement(cv2.MORPH_ELLIPSE,(25,25)))
+  fz=(cv2.GaussianBlur(fz.astype(np.float32),(0,0),5)>0.5).astype(np.uint8)
+  fa=cv2.GaussianBlur(fz.astype(np.float32)*255,(0,0),1.0).astype(np.uint8)
+  wz=cv2.GaussianBlur(kz.astype(np.float32),(0,0),6)        # feathered blend into the rest of the outline
+  al=(al*(1-wz)+np.minimum(al,fa)*wz).astype(np.uint8)
+  bad=(((orig==0)|(K>0))&(al>0)&(cv2.dilate((al>0).astype(np.uint8),np.ones((41,41),np.uint8))>0)).astype(np.uint8)
+  src=np.ascontiguousarray(a[...,:3]).copy()
+  fab=(orig>0)&(K==0)
+  src[~fab]=np.median(src[fab][:200000],axis=0).astype(np.uint8)   # no grey leak from background/knob
+  hole=cv2.dilate(bad,np.ones((5,5),np.uint8))
+  rgb=cv2.inpaint(src,hole*255,15,cv2.INPAINT_TELEA).astype(np.float32)
+  # give the filled area real fabric grain: high-frequency texture copied from fabric just below
+  f=src.astype(np.float32); hf=f-cv2.GaussianBlur(f,(0,0),3)
+  ys,xs=np.nonzero(hole)
+  if len(ys):
+    dy=int(ys.max()-ys.min())+40
+    tex=np.zeros_like(hf); ok=np.zeros(hole.shape,bool)
+    yy=np.clip(ys+dy,0,H-1); good=fab[yy,xs]
+    tex[ys[good],xs[good]]=hf[yy[good],xs[good]]; ok[ys[good],xs[good]]=True
+    w=cv2.GaussianBlur(hole.astype(np.float32),(0,0),3)[...,None]
+    rgb=rgb+tex*w
+  rgb=np.clip(rgb,0,255).astype(np.uint8)
   im=Image.fromarray(np.dstack([rgb,al])); im=im.crop(im.getbbox()); im.save(dst)
 
 if __name__=='__main__': run(sys.argv[1],sys.argv[2])

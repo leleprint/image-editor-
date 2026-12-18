@@ -69,8 +69,8 @@
 - Garments arrive on green screen on a valet stand (wooden neck hanger + black bar/hooks, wooden stand,
   white table): remove all of it, keep only the garment, edge may be trimmed a few mm
   (`tools/instagram/scontorna_capo.py`; wood is found by its brown-orange colour, so check brown garments by hand).
-  Without a client contour: scontorna_capo.py -> straighten -> `tools/instagram/rifinisci_capo.py` (hanger knobs cut by shape
-  and the shoulder/neck line rebuilt as a smooth curve; outline must be CLEAN and CONTINUOUS on shoulders, sleeves and both
+  Without a client contour: scontorna_capo.py -> straighten -> `tools/instagram/rifinisci_capo.py` (hanger knobs found by shape, removed by colour:
+  keep ONLY the real garment, never rebuild/inpaint fabric (blurry); outline CLEAN and CONTINUOUS on shoulders, sleeves and both
   sides: no steps, bites or spikes; Filippo rejected ragged shoulders). Check every edge on magenta before composing.
   Gadgets: always remove the whole background, including inside rings; drop pieces cut by the photo edge.
   Client may send photos with their own contour already cut out (transparent line, shown white): keep only what is
