@@ -76,6 +76,10 @@
   real shoulders/collar kept; Filippo rejected flattened/chewed tops). Polo collars stand up: remove the tray pieces by hand.
   DARK garments (black/navy): scontorna_capo_scuro.py instead of scontorna_capo.py (garment = dark & not green; prints on the edge kept;
   stand below the hem cut), then rifinisci_capo.py --senza-legno (printed motifs like tortellini look like wood).
+  Dark-garment HEM (stand bar, black wheels, grey table show under it): spalle_capo.py -> orlo_scuro.py -> rifinisci
+  --senza-legno --senza-pomelli -> orlo_scuro_fondo.py (strips grey/brown fringe; STUB=<px> also cuts narrow black
+  wheel stubs). Check the hem brightened x4 on magenta; if wheels are still glued to it, trace the real hem by hand
+  with orlo_a_mano.py (x,y polyline). Hem corners may really hang lower than the middle: compare with the photo.
   Gadgets on the stand: scontorna_gadget.py (green ratio/threshold, wood, LIM box for tray/hooks); bags over the wooden frame:
   scontorna_poligono.py with a hand polygon of the body (loose cords/straps over wood are dropped).
   Gadgets: always remove the whole background, including inside rings; drop pieces cut by the photo edge.
