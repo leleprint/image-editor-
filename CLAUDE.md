@@ -86,6 +86,11 @@
   received in chat to `archivio/immagini-ricevute/`, writes the readable chat to
   `archivio/conversazione/<date>-<session>.txt`, commits `archivio/` and pushes the current branch.
 - Claude's only job: save every final client zip directly as `archivio/consegne/<Cliente>.zip` (replace the old one).
+- Social: Site Manager (Claude session on Filippo's PC, title "Site Manager") publishes the posts. When Filippo
+  approves a post, put it in `archivio/da-pubblicare/<yyyy-mm-dd>-<cliente>/` (numbered images, didascalia.txt,
+  info.txt: type, order, client, technique, tag or NO tag, approval), commit + push, then send_message to the
+  "Site Manager" session saying what to publish. It reports back with PUBBLICATO.txt / PROBLEMA.txt in the folder.
+  Never queue a post Filippo has not approved.
 
 ## Final delivery (ALWAYS, at the end of every job)
 When a job is finished, without being asked, build ONE folder named after the client
