@@ -2619,3 +2619,20 @@ For the 6 new posts I gave it the images ready to use and the client names for r
 
 ------------------------------------------------------------
 
+TU  [2026-12-18 17:00]
+non chiedermi ogni volta il prermesso, puoi rendere automatico?
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 17:00]
+Ho preparato le modifiche per non doverti più chiedere il permesso, ma non sono ancora salvate. Il sistema di sicurezza ha bloccato il comando, perché cambiare i permessi riduce i controlli su quello che faccio. Le due modifiche sono:
+
+1. **Regola del progetto:** quando i post sono pronti li metto subito in coda, avviso Site Manager e intanto mando a te le immagini. Non ti chiedo più né l'ok né tecnica, città o profilo, perché quelle cose le sa Site Manager. Se vuoi una correzione la faccio, e Site Manager rilegge la cartella prima di pubblicare.
+2. **Permessi:** salvare su GitHub (commit e push), lanciare i miei script e scrivere a Site Manager diventano autorizzati una volta per tutte.
+
+Queste regole valgono per me, non per Site Manager. Se anche lui ti chiede conferme sul PC, va impostato nella sua chat.
+
+Resta da autorizzare questo salvataggio, così d'ora in poi i post partono da soli senza che io ti chieda il permesso.
+
+------------------------------------------------------------
+
