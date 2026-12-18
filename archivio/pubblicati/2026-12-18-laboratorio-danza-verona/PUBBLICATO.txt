@@ -11,3 +11,5 @@ testo pubblicato in didascalia_pubblicata.txt. Motivi, da seguire anche per i pr
 3. Su Meta niente link nel testo: "leleprint.com" e "@leleprint_" sostituiti da "👉 Link nel profilo".
 4. Solo affermazioni verificate: "Anche pochi pezzi" e "Configuri tutto online" tolti (per i gadget ci sono minimi e non tutto e' nel configuratore); messi "Bozza grafica gratuita entro 24 ore" e "Spedizione in tutta Italia".
 5. Hashtag in minuscolo, 5-8, con #leleprint e #lavorirealizzati.
+
+AGGIORNAMENTO 18/12/2026: aggiunta la tecnica di stampa nel testo (Filippo: "se sono corrette mettile pure le tecniche di stampa"; dedotta dalle foto). Testo aggiornato in didascalia.txt.
