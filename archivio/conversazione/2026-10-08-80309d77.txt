@@ -2395,3 +2395,22 @@ ok rendi tutto automatico
 
 ------------------------------------------------------------
 
+CLAUDE  [2026-12-18 16:37]
+Ho reso tutto automatico, non devi più mandare niente a mano. Le regole e gli script sono già su GitHub, nello stesso branch di prima.
+
+- **Alla fine di ogni mia risposta** l'archivio si aggiorna da solo e viene salvato su GitHub. Nell'archivio finiscono:
+  - le foto e i file che mi mandi in chat;
+  - la chat, salvata come testo con un file per ogni sessione;
+  - gli zip finali dei clienti, che d'ora in poi salvo direttamente nell'archivio.
+- **Quando apri Claude sul PC nella cartella del progetto** scarica da solo le ultime novità, quindi non serve più `git pull`.
+
+Ho provato lo script a mano su questa sessione: è andato senza errori e, giustamente, non ha salvato niente perché non c'erano novità. Non ho ancora visto l'aggiornamento partire da solo alla fine di una risposta, né con un'immagine nuova: lo vedrai dalla tua prossima foto.
+
+Sul PC devi fare solo due cose, una volta sola:
+1. Scaricare il progetto con `git clone` e `git checkout` del branch, come ti ho scritto prima.
+2. Al primo avvio di `claude` in quella cartella, accettare quando ti chiede se fidarti delle impostazioni del progetto. Serve perché gli automatismi possano partire.
+
+Gli automatismi su GitHub funzionano solo se il PC può caricarci file, cioè se lì sei collegato a GitHub con il tuo account. Le immagini che incolli nella chat sul PC potrebbero non essere copiate in automatico, perché lì vengono salvate in un altro posto. Lo controllo la prima volta che lavoriamo dal PC.
+
+------------------------------------------------------------
+
