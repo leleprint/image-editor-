@@ -3008,3 +3008,44 @@ Ho messo i 6 caroselli in coda in `archivio/da-pubblicare/` e salvato tutto (com
 
 ------------------------------------------------------------
 
+TU  [2026-12-18 21:44]
+sono tutte un pò mangiate
+controlla bene
+soprattuto il lato superiore
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 21:47]
+Sto rifacendo la linea delle spalle su tutte le magliette (prima i ganci venivano tagliati appiattendo e "mangiando" le spalle). Quasi pronto, ancora qualche spigolo da sistemare.
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 21:48]
+Le magliette ora hanno le spalle pulite. Controllo la polo e i gadget (lato superiore).
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 21:49]
+Tutto rifatto; aggiorno le cartelle in coda e ti mando le nuove immagini.
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 21:50]
+Avevi ragione, ho rifatto lo scontorno del lato superiore. Ti ho mandato qui sopra tutte le immagini che sono cambiate.
+
+**Cosa non andava:** per togliere i ganci del servomuto tagliavo tutto all'altezza dei ganci. Così le spalle venivano appiattite o mangiate, e a volte restavano scalini e pezzetti di gancio.
+
+**Cosa ho cambiato:**
+- **Magliette:** adesso tolgo solo il gancio. Sotto il gancio il bordo segue la curva della spalla e si unisce senza scalini al bordo vero ai due lati. Il resto delle spalle e del colletto resta com'è nella foto. Solo sulle magliette bianche ho riempito una striscia sottile (al massimo 25 px) dove il gancio copriva la stoffa.
+- **Polo Why Not:** ora le punte del colletto ci sono. Prima venivano tagliate insieme ai ganci, che ho tolto a mano.
+- **Borsa BabyGym:** si vedevano delle lettere nere in "BabyGym", ora è corretta.
+- **Borraccia e ombrelli:** ho tolto il riflesso verde del telo.
+
+**Limiti che restano:**
+- Sullo zaino ODA con le tasche il bordo alto è quasi dritto: lì la parte vera è nascosta dal vassoio del servomuto.
+- I manici della borsa BabyGym finiscono dove passano sopra la gruccia di legno.
+
+Le cartelle in `archivio/da-pubblicare/` hanno già le immagini nuove e ho salvato tutto. Site Manager non l'ho ancora avvisato: quando mi dici "ok" gli mando il messaggio.
+
+------------------------------------------------------------
+
