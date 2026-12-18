@@ -1,9 +1,10 @@
 """Stop hook: keep archivio/ in sync and push it, so every Claude (cloud or the user's PC) sees it.
 - copies the images the user sent in this session to archivio/immagini-ricevute/
+  (cloud: from the session's images folder; PC: decoded from the chat transcript)
 - rewrites this session's readable chat in archivio/conversazione/
 - commits archivio/ and pushes the current branch.
 Never blocks Claude: any error is printed to stderr and the hook exits 0."""
-import glob, hashlib, json, os, shutil, subprocess, sys
+import base64, glob, hashlib, json, os, subprocess, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -16,21 +17,50 @@ def sha(p):
     return hashlib.sha256(open(p, 'rb').read()).hexdigest()
 
 
-def copy_images(session_id):
+EXT = {'image/jpeg': '.jpg', 'image/png': '.png', 'image/webp': '.webp', 'image/gif': '.gif'}
+
+
+def save(data, name, known):
+    h = hashlib.sha256(data).hexdigest()
+    if h in known:
+        return
+    if os.path.exists(os.path.join(IMG_DIR, name)):            # a new session restarts numbering
+        stem, ext = os.path.splitext(name)
+        name = f"{stem}-{h[:8]}{ext}"
+    with open(os.path.join(IMG_DIR, name), 'wb') as f:
+        f.write(data)
+    known.add(h)
+
+
+def transcript_images(path):
+    """Images pasted in chat, as stored inside the transcript (works on any PC)."""
+    for line in open(path, encoding='utf-8'):
+        if '"image"' not in line:
+            continue
+        try:
+            e = json.loads(line)
+        except ValueError:
+            continue
+        if e.get('type') != 'user':
+            continue
+        c = (e.get('message') or {}).get('content')
+        for p in c if isinstance(c, list) else []:
+            src = (p.get('source') or {}) if p.get('type') == 'image' else {}
+            if src.get('type') == 'base64':
+                yield base64.b64decode(src['data']), EXT.get(src.get('media_type'), '.img')
+
+
+def copy_images(session_id, transcript):
     if not session_id:
         return
     os.makedirs(IMG_DIR, exist_ok=True)
     known = {sha(os.path.join(IMG_DIR, f)) for f in os.listdir(IMG_DIR)}
-    for src in sorted(glob.glob(f'/tmp/claude-*/*/{session_id}/images/*')):
-        h = sha(src)
-        if h in known:
-            continue
-        name = os.path.basename(src)
-        if os.path.exists(os.path.join(IMG_DIR, name)):        # new session restarts numbering
-            stem, ext = os.path.splitext(name)
-            name = f"{session_id[:8]}-{stem}{ext}"
-        shutil.copy2(src, os.path.join(IMG_DIR, name))
-        known.add(h)
+    files = sorted(glob.glob(f'/tmp/claude-*/*/{session_id}/images/*'))   # cloud: originals kept on disk
+    for src in files:
+        save(open(src, 'rb').read(), os.path.basename(src), known)
+    if not files and transcript and os.path.exists(transcript):          # PC: take them from the chat
+        for i, (data, ext) in enumerate(transcript_images(transcript), 1):
+            save(data, f"{session_id[:8]}-{i}{ext}", known)
 
 
 def git(*args):
@@ -42,8 +72,8 @@ def main():
         data = json.load(sys.stdin)
     except Exception:
         data = {}
-    copy_images(data.get('session_id', ''))
     tp = data.get('transcript_path')
+    copy_images(data.get('session_id', ''), tp)
     if tp and os.path.exists(tp):
         esporta_conversazione.export(tp)
     git('add', 'archivio')
