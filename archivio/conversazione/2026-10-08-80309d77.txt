@@ -2711,3 +2711,58 @@ Dimmi cosa vuoi: correggo qualcosa nelle immagini, le tolgo dalla coda o le mand
 
 ------------------------------------------------------------
 
+TU  [2026-12-18 17:15]
+sono fatte decenti le foto ma non perfette le spalle per dire non sono venute benissimo
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 17:16]
+Rifaccio il ritaglio delle spalle da zero: ricostruisco la linea spalla-collo dove c'erano i pomelli e liscio tutto il contorno.
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 17:17]
+Il rilevamento dei pomelli per colore prende anche il tessuto in ombra. Lo cambio: li trovo per forma, come colonne che spuntano dal profilo delle spalle.
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 17:17]
+Ora le spalle sono lisce. Resta da sistemare la macchia grigia dove c'erano i pomelli sul retro: la riempio solo con il tessuto vicino.
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 17:18]
+I fianchi sono puliti, ma hanno ancora qualche leggera ondulazione: li raddrizzo con una lisciatura più forte solo sui tratti verticali, dall'ascella all'orlo.
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 17:18]
+Ora i lati sono lisci e continui. Compongo i post e controllo il risultato finale.
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 17:18]
+Ora vanno bene. Aggiorno la coda, salvo il metodo come strumento e ti mando le immagini.
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 17:18]
+Path typo in my check only (wrote to scratchpad/t.png); re-check.
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 17:19]
+Ti ho mandato le due magliette Sakura Dojo rifatte: ora il contorno è pulito e continuo su tutto il capo.
+
+- **Spalle e collo:** ho tolto i pomelli dell'appendino e rifatto la linea spalla-collo con una curva liscia. Il tessuto dove c'erano i pomelli l'ho ricostruito da quello vicino.
+- **Lati destro e sinistro:** dall'ascella all'orlo sono lisci, senza scalini, morsi o ondulazioni.
+- **Maniche e orlo:** nessun residuo di verde o del supporto.
+
+Le immagini in coda sono già aggiornate, nella cartella `archivio/da-pubblicare/2026-12-18-sakura-dojo/`. Ho salvato il metodo come strumento (`tools/instagram/rifinisci_capo.py`) e in `CLAUDE.md` ho aggiunto la regola che il contorno deve essere pulito e continuo, così la prossima volta lo uso subito. È tutto salvato e caricato online.
+
+Site Manager non l'ho ancora avvisato, perché prima mi hai fermato. Se le immagini ti vanno bene, glielo mando così le programma al prossimo martedì o sabato libero.
+
+Mando il post Sakura Dojo a Site Manager?
+
+------------------------------------------------------------
+
