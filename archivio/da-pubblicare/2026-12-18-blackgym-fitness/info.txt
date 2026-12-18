@@ -1,0 +1,12 @@
+Cliente (dalla stampa): Blackgym Fitness (t-shirt bianca e nera, logo bg; retro QR + @blackgymfitness stampato)
+Tipo: carosello di 3 (bianca fronte, nera fronte, nera retro)
+Immagini: 1080x1080 gia' pronte (scontornate, raddrizzate, sfondo LeLePrint). Non modificarle.
+Approvato da Filippo: si' (18/12/2026).
+Didascalia: NON inclusa. Filippo dice che tecnica, citta', nome esatto del cliente e profilo Instagram li sai gia' tu:
+scrivila tu nel formato LeLePrint (riga gancio con emoji; "Per <Cliente> abbiamo realizzato ..." con prodotti, colori,
+tecnica; una riga sul vantaggio; elenco puntato con emoji; "✅ Anche pochi pezzi"; "✅ Configuri tutto online su
+leleprint.com"; domanda al lettore; "📩 Scrivici per un preventivo!"; "🌐 leleprint.com"; "📱 @leleprint_";
+hashtag CamelCase che iniziano con #LeLePrint, con nome cliente e citta'). Tecnica a intaglio = "vinile da intaglio".
+Tagga il cliente solo se conosci il profilo con certezza.
+Salva la didascalia usata in didascalia.txt in questa cartella prima di spostarla in archivio/pubblicati/.
+Nota: sul retro e' stampato @blackgymfitness: usalo come tag solo se confermi che e' il loro profilo.
