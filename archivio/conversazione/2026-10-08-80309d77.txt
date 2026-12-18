@@ -2794,3 +2794,17 @@ Se ti vanno bene così, mando il post Sakura Dojo a Site Manager da programmare?
 
 ------------------------------------------------------------
 
+TU  [2026-12-18 17:21]
+perfetto
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-18 17:25]
+Ho mandato il post Sakura Dojo a Site Manager. Ora è in coda come approvato da te: scriverà lui la didascalia e lo metterà nel prossimo martedì o sabato libero alle 18:00, che dovrebbe essere martedì 12/01.
+
+Quando l'avrà programmato, nella cartella comparirà `PUBBLICATO.txt` con data e ora; se c'è un problema, `PROBLEMA.txt`. Te lo riferisco appena lo vedo.
+
+Mandami pure altre foto, anche senza contorno: ora il ritaglio pulito lo faccio da solo.
+
+------------------------------------------------------------
+
