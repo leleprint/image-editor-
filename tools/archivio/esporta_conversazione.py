@@ -1,12 +1,12 @@
-"""Write the readable chat (user + Claude text, no tool output) of the Claude Code session transcripts
-to archivio/conversazione/conversazione-leggibile.txt.  Usage: python3 tools/archivio/esporta_conversazione.py"""
-import glob, json, os
+"""Readable chat (user + Claude text, no tool output) of every Claude Code session of this project,
+one file per session: archivio/conversazione/<date>-<session>.txt.
+Usage: python3 tools/archivio/esporta_conversazione.py [transcript.jsonl ...]"""
+import glob, json, os, sys
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-OUT = os.path.join(ROOT, 'archivio', 'conversazione', 'conversazione-leggibile.txt')
-HEAD = ("Conversazione LeLePrint con Claude (testo dei messaggi, senza immagini).\n"
-        "Nota: le prime ore del 08/10/2026 (Dance Studio Bovolone, Maestra Benedetta) non sono piu' salvate;\n"
-        "restano le specifiche in CLAUDE.md.\n\n")
+OUT_DIR = os.path.join(ROOT, 'archivio', 'conversazione')
+NOTE = {'80309d77': "Nota: le prime ore del 08/10/2026 (Dance Studio Bovolone, Maestra Benedetta) non sono piu' "
+                    "salvate; restano le specifiche in CLAUDE.md.\n"}
 
 
 def messages(path):
@@ -31,13 +31,22 @@ def messages(path):
         yield e.get('timestamp', ''), ('TU' if t == 'user' else 'CLAUDE'), txt
 
 
-rows = []
-for f in glob.glob(os.path.expanduser('~/.claude/projects/*image-editor*/*.jsonl')):
-    rows.extend(messages(f))
-rows.sort(key=lambda r: r[0])
-os.makedirs(os.path.dirname(OUT), exist_ok=True)
-with open(OUT, 'w', encoding='utf-8') as out:
-    out.write(HEAD)
-    for ts, who, txt in rows:
-        out.write(f"{who}  [{ts[:16].replace('T', ' ')}]\n{txt}\n\n" + '-' * 60 + '\n\n')
-print(OUT, len(rows), 'messaggi')
+def export(path):
+    rows = sorted(messages(path), key=lambda r: r[0])
+    if not rows:
+        return None
+    sid = os.path.basename(path)[:8]
+    out = os.path.join(OUT_DIR, f"{rows[0][0][:10]}-{sid}.txt")
+    os.makedirs(OUT_DIR, exist_ok=True)
+    with open(out, 'w', encoding='utf-8') as f:
+        f.write(f"Conversazione LeLePrint con Claude, sessione {sid} (solo testo, immagini in archivio/immagini-ricevute).\n")
+        f.write(NOTE.get(sid, '') + '\n')
+        for ts, who, txt in rows:
+            f.write(f"{who}  [{ts[:16].replace('T', ' ')}]\n{txt}\n\n" + '-' * 60 + '\n\n')
+    return out
+
+
+if __name__ == '__main__':
+    paths = sys.argv[1:] or glob.glob(os.path.expanduser('~/.claude/projects/*image-editor*/*.jsonl'))
+    for p in paths:
+        print(export(p))

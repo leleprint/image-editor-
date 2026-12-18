@@ -80,11 +80,12 @@
   "🌐 leleprint.com", "📱 @leleprint_"; CamelCase hashtags starting #LeLePrint, incl. client name and city.
   Technique wording: "vinile da intaglio". Ask for the client's Instagram handle before tagging; never guess it.
 
-## Archive (so the user's local Claude Code sees everything)
-- Every file the user sends in chat: copy it to `archivio/immagini-ricevute/` (keep its number).
-- Every final client zip: copy it to `archivio/consegne/<Cliente>.zip` (replace the old one).
-- At the end of every job, run `python3 tools/archivio/esporta_conversazione.py` (readable chat), then commit
-  and push, so `git pull` on the user's PC brings rules, chat, received files and deliveries.
+## Archive (automatic, so the user's local Claude Code sees everything)
+- `.claude/settings.json` hooks do it, the user never sends anything by hand:
+  SessionStart = `git pull`; Stop (end of every reply) = `tools/archivio/archivia.py`, which copies the images
+  received in chat to `archivio/immagini-ricevute/`, writes the readable chat to
+  `archivio/conversazione/<date>-<session>.txt`, commits `archivio/` and pushes the current branch.
+- Claude's only job: save every final client zip directly as `archivio/consegne/<Cliente>.zip` (replace the old one).
 
 ## Final delivery (ALWAYS, at the end of every job)
 When a job is finished, without being asked, build ONE folder named after the client
