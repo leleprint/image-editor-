@@ -3182,3 +3182,17 @@ Se ti vanno bene dimmi "manda" e le passo a Site Manager.
 
 ------------------------------------------------------------
 
+TU  [2026-12-19 09:29]
+ok sembrano apposto, manda pure
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-19 09:29]
+Ho passato i 6 caroselli a Site Manager e ha ricevuto il messaggio: Daruma Dojo, ODA Mantova, BabyGym DoReMi, Why Not B&B, Afrodite Arte Verona e Ian Inker, 23 immagini in tutto.
+
+In ogni cartella ho segnato la tua approvazione di oggi. Le didascalie le scrive Site Manager con le sue regole e nessun cliente viene taggato.
+
+Quando li pubblica lascia in ogni cartella un file PUBBLICATO.txt col link al post; se qualcosa va storto lascia invece PROBLEMA.txt col motivo.
+
+------------------------------------------------------------
+
