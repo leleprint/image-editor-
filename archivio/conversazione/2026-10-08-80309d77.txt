@@ -3158,3 +3158,27 @@ Guardale con calma. Quando mi dai l'ok le passo a Site Manager; se qualcosa non 
 
 ------------------------------------------------------------
 
+TU  [2026-12-19 09:04]
+ok, certe foto hanno troppa exposure o riflessi di luce, ricordati di aggiustarle sempre queste cose, migliora la qualità della foto modificando luce colori e tutto, non aggressivamente, giusto di qualche grado per migliorare
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-19 09:07]
+Neri più profondi e stampe più vive, sempre leggero. Ricompongo tutti i post.
+
+------------------------------------------------------------
+
+CLAUDE  [2026-12-19 09:08]
+Ho migliorato luce e colori su tutti i 23 post, con un ritocco leggero; ti ho appena mandato le immagini.
+
+- **Riflessi e zone troppo esposte:** li ho abbassati, soprattutto su ombrelli, sacca, asciugamano e borsa. Sulla borraccia (ODA) e sul bordo di un ombrello si vede ancora un po' di riflesso, perché un ritocco più forte avrebbe reso la foto finta.
+- **Neri:** capi e gadget neri adesso sono neri pieni, non più grigiastri, e la trama del tessuto si vede ancora. I capi blu navy (polo e maglietta tortellini) restano blu.
+- **Stampe:** rosso, arancio, oro e il colore dei tortellini sono più brillanti.
+- **Bianchi:** le magliette bianche hanno un po' più di contrasto e non sono più slavate.
+
+Lo sfondo è sempre il template originale, non l'ho toccato. Ho aggiunto in CLAUDE.md che questo ritocco va fatto sempre su ogni post. Commit e push fatti.
+
+Se ti vanno bene dimmi "manda" e le passo a Site Manager.
+
+------------------------------------------------------------
+
