@@ -88,6 +88,9 @@
   Gadgets: always remove the whole background, including inside rings; drop pieces cut by the photo edge.
   Client may send photos with their own contour already cut out (transparent line, shown white): keep only what is
   inside it (close small gaps in the line), then still remove leftover stand/table/green inside.
+  ALWAYS improve the photo before composing (Filippo 19/12/2026): tools/instagram/migliora_foto.py on the cut-out
+  (and on detail slides): tames reflections/over-exposure, deep blacks (not greyish) on dark products, brilliant
+  print colours (vibrance), mild local contrast. Gentle, "a few degrees": the product must still look real.
   ALWAYS straighten the product before composing: rotate a few degrees until it is level (long straight edges,
   piping, seams; print text as a check); products shot sideways are turned so the print reads horizontally.
 - Captions are written by Site Manager with its social rules (approved by Filippo 18/12/2026, see
